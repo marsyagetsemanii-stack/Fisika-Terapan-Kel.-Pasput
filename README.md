@@ -1,4 +1,4 @@
-# Tugas Akhir Fisika Terapan (P16) — Teknik Instrumentasi ITS
+# Tugas Akhir Fisika Terapan — Teknik Instrumentasi ITS
 
 Repository ini berisi kode simulasi numerik Python, skrip grafik Gnuplot, keluaran data, dan laporan lengkap untuk dua studi kasus Fisika Terapan.
 
